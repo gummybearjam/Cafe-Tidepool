@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://bq5681ekq3wng"]
+
+[ext_resource type="Texture2D" uid="uid://0587enpabodk" path="res://wave scene.png" id="1_km816"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WaveScene" type="Sprite2D" parent="."]
+position = Vector2(578, 333)
+scale = Vector2(0.750163, 0.523921)
+texture = ExtResource("1_km816")
+offset = Vector2(30.1686, -33.1589)
