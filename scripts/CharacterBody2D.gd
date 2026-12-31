@@ -27,4 +27,5 @@ func _physics_process(delta):
 
 	move_and_slide()
 	var poop = "test msg"
-	print(poop)
+	print(poop) 
+	print("hello!")
